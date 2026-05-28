@@ -1,0 +1,89 @@
+.tittulo h1 {
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: whitesmoke;
+    font-size: 35px;
+}
+
+.tittulo h3 {
+    text-align: center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: rgb(40, 40, 40);
+    color: white;
+}
+
+html {
+    background-color: rgb(34, 34, 34);
+}
+
+.imagemetextohk p {
+    text-align: justify;
+    font-size: 20px;
+    font-family: cursive;
+    color: whitesmoke;
+}
+
+.imagemetextohk li {
+    text-align: justify;
+    color: whitesmoke;
+    font-family: cursive;
+    font-size: 30px;
+}
+
+.lsthk li {
+    text-align: justify;
+    color: whitesmoke;
+    font-family: cursive;
+    font-size: 20px;
+}
+
+.hkk {
+    text-align: center;
+    font-size: 30px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: whitesmoke;
+    text-decoration: underline rgb(6, 0, 58);
+    text-shadow: rgb(6, 0, 58) 0px 0px 60px;
+    border-color: rgb(6, 0, 58) -10px;
+    border-radius: 100px;
+    background-color: rgb(6, 0, 58);
+    border-width: 5px 16px 5px 16px;
+    border-style: solid;
+    border-color: rgb(6, 0, 58);
+}
+
+.imagemetextoss p {
+    text-align: justify;
+    font-size: 20px;
+    font-family: cursive;
+    color: whitesmoke;
+}
+
+.imagemetextoss li {
+    text-align: justify;
+    color: whitesmoke;
+    font-family: cursive;
+    font-size: 30px;
+}
+
+.lstss li {
+    text-align: justify;
+    color: whitesmoke;
+    font-family: cursive;
+    font-size: 20px;
+}
+
+.sss {
+    text-align: center;
+    font-size: 30px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: whitesmoke;
+    text-decoration: underline rgb(128, 0, 0);
+    text-shadow: rgb(128, 0, 0) 0px 0px 60px;
+    border-color: rgb(128, 0, 0) -10px;
+    border-radius: 100px;
+    background-color: rgb(128, 0, 0);
+    border-width: 5px 16px 5px 16px;
+    border-style: solid;
+    border-color: rgb(128, 0, 0);
+}
