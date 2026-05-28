@@ -87,3 +87,24 @@ html {
     border-style: solid;
     border-color: rgb(128, 0, 0);
 }
+
+.lnks a {
+    font-size: 23px;
+    color: whitesmoke;
+}
+
+.lnks h3 {
+    text-align: center;
+    color: whitesmoke;
+    font-size: 25px;
+}
+
+.lnkshk {
+    text-shadow: rgb(6, 0, 58) 0px 0px 60px;
+    text-decoration: underline rgb(6, 0, 58);
+}
+
+.lnksss {
+    text-shadow: rgb(128, 0, 0) 0px 0px 60px;
+    text-decoration: underline rgb(128, 0, 0);
+}
